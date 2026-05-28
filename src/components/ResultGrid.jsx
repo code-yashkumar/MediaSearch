@@ -60,7 +60,7 @@ const ResultGrid = () => {
     if(loading) return <h1>loading...</h1>
 
     return (
-    <div className="flex flex-wrap gap-5 justify-center w-full overflow-auto px-10">
+    <div className="flex flex-wrap gap-5 justify-start w-full overflow-auto px-10">
         {results.map((item,idx)=>{
             return <div key={idx} className="rounded-md overflow-hidden" > 
                         <a target="_blank" href={item.url}>

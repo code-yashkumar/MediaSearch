@@ -3,7 +3,9 @@ import HomePage from './pages/HomePage'
 import CollectionPage from './pages/CollectionPage'
 import { Routes, Route } from 'react-router-dom'
 import Navbar from './components/Navbar'
-// import { fetchPhotos, fetchPoke, fetchVideos } from './api/mediaApi'
+ import { ToastContainer} from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css'
+
 
 const App = () => {
   
@@ -14,6 +16,8 @@ const App = () => {
         <Route path='/' element={<HomePage/>} /> 
         <Route path='/collection' element={<CollectionPage />} />
       </Routes>
+
+      <ToastContainer />
     </div> 
   )
 }

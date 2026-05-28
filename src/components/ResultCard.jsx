@@ -1,11 +1,12 @@
+import {useDispatch} from 'react-redux'
+import { addCollection, addedToast } from '../redux/features/collectionSlice'
+
 const ResultCard = ({ item }) => {
+
+    const dispatch= useDispatch()
     const addToCollection=(item)=>{
-    console.log(item);  
-        const oldData= JSON.parse(localStorage.getItem('collection')) || []
-        const newData=[...oldData,item]
-        localStorage.setItem('collection',JSON.stringify(newData))
-        console.log(newData);
-        
+        dispatch(addCollection(item))
+        dispatch(addedToast() )
     }
 
 
